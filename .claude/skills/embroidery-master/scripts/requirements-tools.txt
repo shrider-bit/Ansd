@@ -1,0 +1,13 @@
+# Packages for the embmaster tools (image tracing, text shaping, preview, validation, analysis).
+# cli-anything-inkstitch[satin] is installed separately from its pinned git commit.
+pyembroidery==1.5.1
+numpy>=2.0
+scipy>=1.10
+shapely>=2.0
+Pillow>=10.0
+fonttools>=4.40
+svgelements>=1.9
+lxml>=4.9
+vtracer>=0.6
+uharfbuzz>=0.40
+olefile>=0.47

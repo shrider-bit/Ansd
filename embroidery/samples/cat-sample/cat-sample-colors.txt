@@ -1,0 +1,12 @@
+cat-sample  79.0 x 118.0 mm  13044 stitches
+
+Thread order (needed at the machine for DST/EXP, which store no colours):
+ 1. #fcb257  Janome 274 Tangerine | Brother 33 Pumpkin | 17.4 m
+ 2. #fffff2  Janome 253 Ivory White | Brother 29 White | 4.4 m
+ 3. #e3c4b4  Janome 223 Beige Gray | Brother 40 Warm Gray | 0.9 m
+ 4. #f9676b  Janome 234 Coral | Brother 48 Carmine | 0.1 m
+ 5. #33200a  Janome 260 Dark Sepia | Brother 24 Dark Brown | 4.9 m
+ 6. #970533  Janome 215 Wine Red | Brother 51 Dark Fuchsia | 2.4 m
+ 7. #33200a  Janome 260 Dark Sepia | Brother 24 Dark Brown | 2.4 m
+
+Bobbin: about 10.9 m

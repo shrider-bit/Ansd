@@ -1,0 +1,11 @@
+haifa-store  111.8 x 112.8 mm  8833 stitches
+
+Thread order (needed at the machine for DST/EXP, which store no colours):
+ 1. #899856  Janome 246 Moss Green | Brother 17 Russet Brown | 10.7 m
+ 2. #237336  Janome 226 Green | Brother 54 Emerald Green | 10.3 m
+ 3. #de649e  Janome 266 Floral Pink | Brother 43 Pink | 2.8 m
+ 4. #fcb257  Janome 274 Tangerine | Brother 33 Pumpkin | 0.3 m
+ 5. #970533  Janome 215 Wine Red | Brother 51 Dark Fuchsia | 4.1 m
+ 6. #237336  Janome 226 Green | Brother 54 Emerald Green | 1.5 m
+
+Bobbin: about 9.9 m

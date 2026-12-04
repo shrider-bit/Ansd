@@ -1,0 +1,420 @@
+{
+  "name": "haifa-store",
+  "out": ".",
+  "files": {
+    "pes": "haifa-store.pes",
+    "dst": "haifa-store.dst",
+    "jef": "haifa-store.jef"
+  },
+  "colors": "haifa-store-colors.txt",
+  "hoop": "janome-sq14",
+  "fabric": "woven",
+  "reports": [
+    {
+      "file": "haifa-store.jef",
+      "format": "jef",
+      "status": "PASS",
+      "ok": true,
+      "summary": {
+        "width_mm": 111.8,
+        "height_mm": 112.8,
+        "stitches": 8833,
+        "color_blocks": 6,
+        "distinct_colors": 5,
+        "thread_changes": 5,
+        "trims": 56,
+        "jumps": 87,
+        "longest_stitch_mm": 6.41,
+        "median_stitch_mm": 3.29,
+        "needle_peak_per_mm2": 11.0,
+        "thread_peak_mm_per_mm2": 17.6,
+        "minutes_at_600spm": 25.9,
+        "top_thread_m": 29.8,
+        "bobbin_m": 9.9,
+        "fabric": "woven"
+      },
+      "checks": [
+        {
+          "id": "readable",
+          "status": "PASS",
+          "message": "reads back: 8833 stitches, 6 colour block(s)"
+        },
+        {
+          "id": "hoop",
+          "status": "PASS",
+          "message": "111.8 x 112.8 mm fits janome-sq14 (140 x 140 mm field)",
+          "clearance_mm": [
+            14.1,
+            13.6
+          ]
+        },
+        {
+          "id": "header",
+          "status": "PASS",
+          "message": "JEF header: 6 colours, hoop code 2 (B 140x200), 111.8 x 112.8 mm",
+          "hoop_code": 2
+        },
+        {
+          "id": "stitch_count",
+          "status": "INFO",
+          "message": "8833 stitches, about 25.9 min at 600 spm"
+        },
+        {
+          "id": "colors",
+          "status": "INFO",
+          "message": "5 thread change(s), 6 colour block(s), 5 distinct colour(s); a thread comes back 1 time(s). Fine when layering needs it, otherwise reorder to save changes"
+        },
+        {
+          "id": "stitch_length",
+          "status": "PASS",
+          "message": "longest stitch 6.4 mm, median 3.3 mm"
+        },
+        {
+          "id": "tiny_stitches",
+          "status": "PASS",
+          "message": "12 stitches under 0.3 mm (0.14%)"
+        },
+        {
+          "id": "jumps",
+          "status": "PASS",
+          "message": "56 trim(s), no long untrimmed travel"
+        },
+        {
+          "id": "needle_density",
+          "status": "PASS",
+          "message": "peak 11.0 needle penetrations per mm2 (woven limit: warn 12, fail 18)",
+          "peak": 11.0,
+          "hotspots": []
+        },
+        {
+          "id": "thread_density",
+          "status": "PASS",
+          "message": "thread cover: typical 5.9, peak 17.6 mm per mm2 (one fill layer is ~4.5; warn 25, fail 32); 0.2% of the stitched area carries 3.5+ layers",
+          "peak": 17.6,
+          "typical": 5.9,
+          "hotspots": []
+        }
+      ],
+      "threads": [
+        {
+          "order": 1,
+          "color": "#899856",
+          "nearest": "Jef 246 Moss Green",
+          "metres": 10.7
+        },
+        {
+          "order": 2,
+          "color": "#237336",
+          "nearest": "Jef 226 Green",
+          "metres": 10.3
+        },
+        {
+          "order": 3,
+          "color": "#de649e",
+          "nearest": "Jef 266 Floral Pink",
+          "metres": 2.82
+        },
+        {
+          "order": 4,
+          "color": "#fcb257",
+          "nearest": "Jef 274 Tangerine",
+          "metres": 0.35
+        },
+        {
+          "order": 5,
+          "color": "#970533",
+          "nearest": "Jef 215 Wine Red",
+          "metres": 4.1
+        },
+        {
+          "order": 6,
+          "color": "#237336",
+          "nearest": "Jef 226 Green",
+          "metres": 1.51
+        }
+      ]
+    },
+    {
+      "file": "haifa-store.pes",
+      "format": "pes",
+      "status": "PASS",
+      "ok": true,
+      "summary": {
+        "width_mm": 111.8,
+        "height_mm": 112.8,
+        "stitches": 8833,
+        "color_blocks": 6,
+        "distinct_colors": 5,
+        "thread_changes": 5,
+        "trims": 64,
+        "jumps": 66,
+        "longest_stitch_mm": 6.41,
+        "median_stitch_mm": 3.29,
+        "needle_peak_per_mm2": 11.0,
+        "thread_peak_mm_per_mm2": 17.6,
+        "minutes_at_600spm": 27.0,
+        "top_thread_m": 29.8,
+        "bobbin_m": 9.9,
+        "fabric": "woven"
+      },
+      "checks": [
+        {
+          "id": "readable",
+          "status": "PASS",
+          "message": "reads back: 8833 stitches, 6 colour block(s)"
+        },
+        {
+          "id": "hoop",
+          "status": "PASS",
+          "message": "111.8 x 112.8 mm fits janome-sq14 (140 x 140 mm field)",
+          "clearance_mm": [
+            14.1,
+            13.6
+          ]
+        },
+        {
+          "id": "header",
+          "status": "PASS",
+          "message": "PES version 0001 with a PEC stitch block"
+        },
+        {
+          "id": "stitch_count",
+          "status": "INFO",
+          "message": "8833 stitches, about 27.0 min at 600 spm"
+        },
+        {
+          "id": "colors",
+          "status": "INFO",
+          "message": "5 thread change(s), 6 colour block(s), 5 distinct colour(s); a thread comes back 1 time(s). Fine when layering needs it, otherwise reorder to save changes"
+        },
+        {
+          "id": "stitch_length",
+          "status": "PASS",
+          "message": "longest stitch 6.4 mm, median 3.3 mm"
+        },
+        {
+          "id": "tiny_stitches",
+          "status": "PASS",
+          "message": "12 stitches under 0.3 mm (0.14%)"
+        },
+        {
+          "id": "jumps",
+          "status": "PASS",
+          "message": "64 trim(s), no long untrimmed travel"
+        },
+        {
+          "id": "needle_density",
+          "status": "PASS",
+          "message": "peak 11.0 needle penetrations per mm2 (woven limit: warn 12, fail 18)",
+          "peak": 11.0,
+          "hotspots": []
+        },
+        {
+          "id": "thread_density",
+          "status": "PASS",
+          "message": "thread cover: typical 5.9, peak 17.6 mm per mm2 (one fill layer is ~4.5; warn 25, fail 32); 0.2% of the stitched area carries 3.5+ layers",
+          "peak": 17.6,
+          "typical": 5.9,
+          "hotspots": []
+        },
+        {
+          "id": "matches",
+          "status": "PASS",
+          "message": "same design as haifa-store.jef (stitches, size, thread changes)"
+        }
+      ],
+      "threads": [
+        {
+          "order": 1,
+          "color": "#66ba49",
+          "nearest": "Brother 37 Leaf Green",
+          "metres": 10.7
+        },
+        {
+          "order": 2,
+          "color": "#2f7e20",
+          "nearest": "Brother 56 Moss Green",
+          "metres": 10.3
+        },
+        {
+          "order": 3,
+          "color": "#f64a8a",
+          "nearest": "Brother 25 Deep Rose",
+          "metres": 2.82
+        },
+        {
+          "order": 4,
+          "color": "#feba35",
+          "nearest": "Brother 12 Orange",
+          "metres": 0.35
+        },
+        {
+          "order": 5,
+          "color": "#770176",
+          "nearest": "Brother 22 Royal Purple",
+          "metres": 4.1
+        },
+        {
+          "order": 6,
+          "color": "#2f7e20",
+          "nearest": "Brother 56 Moss Green",
+          "metres": 1.51
+        }
+      ]
+    },
+    {
+      "file": "haifa-store.dst",
+      "format": "dst",
+      "status": "PASS",
+      "ok": true,
+      "summary": {
+        "width_mm": 111.8,
+        "height_mm": 112.8,
+        "stitches": 8833,
+        "color_blocks": 6,
+        "distinct_colors": 6,
+        "thread_changes": 5,
+        "trims": 64,
+        "jumps": 87,
+        "longest_stitch_mm": 6.41,
+        "median_stitch_mm": 3.29,
+        "needle_peak_per_mm2": 11.0,
+        "thread_peak_mm_per_mm2": 17.6,
+        "minutes_at_600spm": 27.0,
+        "top_thread_m": 29.8,
+        "bobbin_m": 9.9,
+        "fabric": "woven"
+      },
+      "checks": [
+        {
+          "id": "readable",
+          "status": "PASS",
+          "message": "reads back: 8833 stitches, 6 colour block(s)"
+        },
+        {
+          "id": "hoop",
+          "status": "PASS",
+          "message": "111.8 x 112.8 mm fits janome-sq14 (140 x 140 mm field)",
+          "clearance_mm": [
+            14.1,
+            13.6
+          ]
+        },
+        {
+          "id": "header",
+          "status": "PASS",
+          "message": "DST header: 8990 records, 5 colour changes, 111.8 x 112.8 mm"
+        },
+        {
+          "id": "dst_colors",
+          "status": "INFO",
+          "message": "DST stores no colours: the machine stops 5 time(s) and the operator threads from the colour sheet"
+        },
+        {
+          "id": "stitch_count",
+          "status": "INFO",
+          "message": "8833 stitches, about 27.0 min at 600 spm"
+        },
+        {
+          "id": "colors",
+          "status": "PASS",
+          "message": "5 thread change(s), 6 colour block(s), 6 distinct colour(s)"
+        },
+        {
+          "id": "stitch_length",
+          "status": "PASS",
+          "message": "longest stitch 6.4 mm, median 3.3 mm"
+        },
+        {
+          "id": "tiny_stitches",
+          "status": "PASS",
+          "message": "12 stitches under 0.3 mm (0.14%)"
+        },
+        {
+          "id": "jumps",
+          "status": "PASS",
+          "message": "64 trim(s), no long untrimmed travel"
+        },
+        {
+          "id": "needle_density",
+          "status": "PASS",
+          "message": "peak 11.0 needle penetrations per mm2 (woven limit: warn 12, fail 18)",
+          "peak": 11.0,
+          "hotspots": []
+        },
+        {
+          "id": "thread_density",
+          "status": "PASS",
+          "message": "thread cover: typical 5.9, peak 17.6 mm per mm2 (one fill layer is ~4.5; warn 25, fail 32); 0.2% of the stitched area carries 3.5+ layers",
+          "peak": 17.6,
+          "typical": 5.9,
+          "hotspots": []
+        },
+        {
+          "id": "matches",
+          "status": "PASS",
+          "message": "same design as haifa-store.jef (stitches, size, thread changes)"
+        }
+      ],
+      "threads": [
+        {
+          "order": 1,
+          "color": "#285aa0",
+          "nearest": "Jef 222 Ocean Blue",
+          "metres": 10.7
+        },
+        {
+          "order": 2,
+          "color": "#be3c32",
+          "nearest": "Jef 244 Cardinal Red",
+          "metres": 10.3
+        },
+        {
+          "order": 3,
+          "color": "#3c8c50",
+          "nearest": "Jef 226 Green",
+          "metres": 2.82
+        },
+        {
+          "order": 4,
+          "color": "#dcaa28",
+          "nearest": "Jef 272 Old Gold",
+          "metres": 0.35
+        },
+        {
+          "order": 5,
+          "color": "#784696",
+          "nearest": "Jef 261 Violet Blue",
+          "metres": 4.1
+        },
+        {
+          "order": 6,
+          "color": "#e67828",
+          "nearest": "Jef 254 Hazel",
+          "metres": 1.51
+        }
+      ]
+    }
+  ],
+  "status": "PASS",
+  "summary": {
+    "width_mm": 111.8,
+    "height_mm": 112.8,
+    "stitches": 8833,
+    "color_blocks": 6,
+    "distinct_colors": 5,
+    "thread_changes": 5,
+    "trims": 56,
+    "jumps": 87,
+    "longest_stitch_mm": 6.41,
+    "median_stitch_mm": 3.29,
+    "needle_peak_per_mm2": 11.0,
+    "thread_peak_mm_per_mm2": 17.6,
+    "minutes_at_600spm": 25.9,
+    "top_thread_m": 29.8,
+    "bobbin_m": 9.9,
+    "fabric": "woven"
+  },
+  "preview": "haifa-store-preview.png",
+  "density_map": "haifa-store-density.png"
+}
